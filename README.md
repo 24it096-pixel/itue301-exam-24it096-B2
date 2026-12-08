@@ -24,7 +24,7 @@ npm run seed
 cd backend
 npm start   # or: node server.js
 ```
-Runs on `http://localhost:5000`.
+Runs on `http://localhost:5001`.
 
 ### 3. Frontend
 ```bash
