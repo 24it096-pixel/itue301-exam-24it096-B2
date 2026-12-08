@@ -12,7 +12,9 @@ const NavBar = () => {
 
   return (
     <nav className="navbar">
-      <div className="nav-brand">SwiftParcel</div>
+      <Link to={token ? (role === 'agent' ? '/agent' : '/my-parcels') : '/'} className="nav-brand">
+        SwiftParcel
+      </Link>
       <div className="nav-links">
         {!token && <Link to="/">Login</Link>}
         {token && (

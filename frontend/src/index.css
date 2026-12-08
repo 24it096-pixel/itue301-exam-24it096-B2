@@ -21,6 +21,8 @@ body {
 .nav-brand {
   font-weight: 700;
   font-size: 1.2rem;
+  color: #fff;
+  text-decoration: none;
 }
 
 .nav-links {
@@ -101,7 +103,7 @@ body {
 
 .parcel-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
   gap: 16px;
 }
 
@@ -110,12 +112,15 @@ body {
   border: 1px solid #e2e8f0;
   border-radius: 8px;
   padding: 16px;
+  overflow: hidden;
 }
 
 .parcel-card-header {
   display: flex;
   justify-content: space-between;
   align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
   margin-bottom: 10px;
 }
 
